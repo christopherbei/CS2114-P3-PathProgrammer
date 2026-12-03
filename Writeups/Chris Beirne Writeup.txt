@@ -1,0 +1,13 @@
+  Our final product was mostly consistent with our initial spec, only having a few differences in implementation of certain logic and some minor features.
+Specifically, we added a few methods to the model classes to handle logic steps we had overlooked prior and gave the user new options such as choosing
+between a gui / terminal mode or being able to quit easily at any time.
+
+  And to me, "separation of concerns" didn't mean much at the start of this project. The only understanding I had of it was from the name itself. However,
+I now understand that it is an important concept focused on splitting important aspects of a project to improve organization and smooth production. In the
+context of coding, this means separating the functions of a large program into defined classes or groups of classes that work with each other to complete a
+larger task.
+
+  With this project splitting the task into "model", "view", and "controller", there were new considerations that our group needed to make to
+follow the new requirements. Overall though, it wasn't very difficult to split our program into these groups and in the end, helped us keep things more cohesive
+and smooth during all stages of development. The biggest concern with this approach is that we had to add additional logic in places to bridge the boundary
+between the distinct sections that may have been avoided with a simpler structure, but I believe those minor additions were worth the benefits in the end.
