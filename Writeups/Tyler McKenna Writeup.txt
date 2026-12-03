@@ -1,0 +1,17 @@
+	What changed from the spec, and why?
+One thing that changed from the spec is deciding that we are going to have a GUI. We decided we wanted to implement this because we felt like it was an ambitious but doable stretch goal. Another thing that changed from the spec was we added quick commands, for example “f” for forward. This made it so that it was much faster to type in the input commands to complete the game. 
+
+What does “separation of concerns” mean to you after this project?
+After this project, separation of concerns means to me that you should separate different aspects of a program. This makes it so that everything is contained and isolated, so if something needs to be changed it is easier and quicker to do so. If an entire model or view needed to be changed, it could be replaced since each model, view and controller can be interchangeably switched out with another respective model, view or controller.
+
+Where did keeping the model and view apart pay off?
+It paid off when we had to add the non-trivial feature for interactable tiles. It was much easier to implement with the model and view separately because we knew exactly where and what we needed to add in order to implement this new feature.
+
+What did adding your D4 feature reveal about your design — and what would you draw differently if you started over?
+Adding our new D4 feature revealed that our design was well executed. Due to the way our program was set up, it was very easy to add a new feature to the preexisting program. If I had to draw something differently if I started over, I would have from the beginning made a GUI and not have worked on making a terminal display.
+
+Where did MVC feel like overhead, and how did you handle it?
+At times MVC felt like overhead when we were first writing the code for it. Instead of doing what was the first thing we thought of to implement a piece of code, we had to plan how we would make sure it fit into the MVC model. We handled it by reminding ourselves that in the long run, it will be more helpful than the slightly longer amount of time initially writing the code.
+
+How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)
+My approach to using GenAI across all three projects changed considerably for each project. In the first project, I didn’t use any GenAI and neither did my group. In the second project, my group members and I used a significant amount of GenAI. For my third project, I used a little bit of GenAI and my group didn’t use much GenAI either. Across these projects, I have learned that using some GenAI can be a valuable tool, although I would be careful of leaning on it too much.
